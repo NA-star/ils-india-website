@@ -1,0 +1,6 @@
+
+User-agent: *
+Allow: /
+Disallow: /_not-found/
+
+Sitemap: https://www.ilsindia.com/sitemap.xml
