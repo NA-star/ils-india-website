@@ -1,5 +1,5 @@
 import Image from 'next/image'
-import Link from 'next/link'
+import Link from '@/components/static-link'
 import { ArrowRight, ArrowUpRight } from 'lucide-react'
 import { HomeAbout } from '@/components/home-about'
 import { HomeCta } from '@/components/home-cta'

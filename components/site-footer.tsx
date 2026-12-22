@@ -1,5 +1,5 @@
 import Image from 'next/image'
-import Link from 'next/link'
+import Link from '@/components/static-link'
 import { ArrowUpRight, Mail } from 'lucide-react'
 import { getNavSolutions } from '@/lib/solutions'
 

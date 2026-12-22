@@ -1,4 +1,4 @@
-import Link from 'next/link'
+import Link from '@/components/static-link'
 import { ArrowRight, CloudCog, CreditCard, Network, Users } from 'lucide-react'
 
 const focusAreas = [

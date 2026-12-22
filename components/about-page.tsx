@@ -1,5 +1,5 @@
 import Image from 'next/image'
-import Link from 'next/link'
+import Link from '@/components/static-link'
 import { notFound } from 'next/navigation'
 import { Content } from 'v0-cms/react'
 import { ArrowRight, ArrowUpRight, Check, CloudCog, CreditCard, Layers3, Network, Users } from 'lucide-react'

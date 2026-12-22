@@ -1,4 +1,4 @@
-import Link from 'next/link'
+import Link from '@/components/static-link'
 import { ArrowRight, ArrowUpRight, Check } from 'lucide-react'
 import { getSolutionIcon } from '@/components/solution-icons'
 import { cms } from '@/lib/cms'

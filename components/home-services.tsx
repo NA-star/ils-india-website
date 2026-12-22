@@ -1,5 +1,5 @@
 import Image from 'next/image'
-import Link from 'next/link'
+import Link from '@/components/static-link'
 import { ArrowRight, CloudCog, Headset, Layers3, Network, Workflow } from 'lucide-react'
 
 const services = [
