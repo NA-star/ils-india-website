@@ -1,0 +1,26 @@
+<svg width="31" height="25" viewBox="0 0 31 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <g clip-path="url(#q6qtlzrxja)">
+        <path d="M27.102 4.7a3.362 3.362 0 1 1-6.723 0 3.362 3.362 0 0 1 6.723 0Z" fill="url(#4pb0pvybab)"/>
+        <path d="M27.102 4.7a3.362 3.362 0 1 1-6.723 0 3.362 3.362 0 0 1 6.723 0Z" fill="url(#chrcz9u7hc)"/>
+        <path d="M26.393 9.25h-5.305v15.08h5.305V9.25ZM6.504 24.33h5.322L8.029 9.25H2.66l3.845 15.08Z" fill="#EE2737"/>
+        <path d="M15.572 24.33H10.25l3.797-15.08h5.37l-3.845 15.08Z" fill="#EE2737"/>
+    </g>
+    <defs>
+        <radialGradient id="4pb0pvybab" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="rotate(148.817 12.174 5.342) scale(5.39388 4.64224)">
+            <stop offset=".214" stop-color="#FEE54D"/>
+            <stop offset=".511" stop-color="#FFE31D"/>
+            <stop offset=".711" stop-color="#F2BC00"/>
+            <stop offset=".819" stop-color="#D89500"/>
+            <stop offset="1" stop-color="#B46100"/>
+        </radialGradient>
+        <radialGradient id="chrcz9u7hc" cx="0" cy="0" r="1" gradientTransform="matrix(1.39387 -.83861 1.23331 2.04992 25.029 3.53)" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#fff"/>
+            <stop offset=".326" stop-color="#fff" stop-opacity=".65"/>
+            <stop offset=".451" stop-color="#fff" stop-opacity=".4"/>
+            <stop offset=".955" stop-color="#fff" stop-opacity="0"/>
+        </radialGradient>
+        <clipPath id="q6qtlzrxja">
+            <path fill="#fff" d="M0 0h31v25H0z"/>
+        </clipPath>
+    </defs>
+</svg>

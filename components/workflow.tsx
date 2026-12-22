@@ -1,0 +1,21 @@
+'use client'
+
+import { useState } from 'react'
+import { AnimatePresence, motion } from 'framer-motion'
+import { ArrowRight, Check, CircleDot, Layers3, LifeBuoy, Search, Workflow } from 'lucide-react'
+
+const phases = [
+  { name: 'Discover', title: 'Start with the real problem.', copy: 'We listen, map the moving parts, and get aligned on what better looks like for your business.', icon: Search, points: ['Stakeholder workshops', 'Opportunity mapping', 'A clear success measure'] },
+  { name: 'Architect', title: 'Design for what comes next.', copy: 'A pragmatic blueprint brings the user experience, data and technology together from day one.', icon: Layers3, points: ['Solution blueprint', 'Security built in', 'A roadmap your team owns'] },
+  { name: 'Deliver', title: 'Make progress you can see.', copy: 'Small, focused releases create momentum. Your team stays close and in control throughout.', icon: Workflow, points: ['Working software early', 'Regular demos', 'Quality at every step'] },
+  { name: 'Support', title: 'Keep moving after launch.', copy: 'We help you operate, learn and evolve, so your investment keeps delivering long after go-live.', icon: LifeBuoy, points: ['A reliable handover', 'Ongoing improvements', 'A team in your corner'] },
+]
+
+export function WorkflowShowcase() {
+  const [active, setActive] = useState(0)
+  const phase = phases[active]
+  return <section id="solutions" className="section-padding workflow-section"><div className="page-shell"><div className="section-heading"><div><span className="eyebrow">HOW WE WORK</span><h2>From big idea to <span className="text-amber">business as usual.</span></h2></div><p>Good technology is never a handoff. It’s a thoughtful partnership at every step.</p></div>
+    <div className="workflow-tabs" role="tablist" aria-label="Our delivery phases">{phases.map(({ name, icon: Icon }, index) => <button type="button" role="tab" aria-selected={index === active} aria-controls="workflow-panel" id={`phase-tab-${index}`} key={name} onClick={() => setActive(index)} className={`workflow-tab ${index === active ? 'is-active' : ''}`}><span><Icon size={16} /></span>{name}<span className="tab-track"><span /></span></button>)}</div>
+    <div className="workflow-panel" id="workflow-panel" role="tabpanel" aria-labelledby={`phase-tab-${active}`}><AnimatePresence mode="wait"><motion.div key={active} initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -6 }} transition={{ duration: .24 }} className="workflow-copy"><span className="panel-kicker">PHASE {String(active + 1).padStart(2, '0')} <i /> YOUR TEAM, AT THE CENTRE</span><h3>{phase.title}</h3><p>{phase.copy}</p><ul>{phase.points.map((point) => <li key={point}><Check size={15} />{point}</li>)}</ul><a href="#contact" className="text-link">Let’s talk about your project <ArrowRight size={16} /></a></motion.div></AnimatePresence><div className="workflow-screen"><div className="screen-chrome"><span className="chrome-dots"><i /><i /><i /></span><span>ILS / PROJECT SPACE</span><span className="screen-live"><CircleDot size={10} /> IN PROGRESS</span></div><div className="screen-body"><div className="screen-sidebar"><div className="sidebar-logo">ils<span>.</span></div>{phases.map((item, index) => <div key={item.name} className={`sidebar-item ${active === index ? 'selected' : ''}`}><item.icon size={13} />{item.name}<span className="sidebar-check">{index < active ? <Check size={11} /> : ''}</span></div>)}<div className="sidebar-footer"><span /> TEAM WORKSPACE</div></div><div className="screen-content"><div className="screen-content-head"><div><span>DELIVERY OVERVIEW</span><strong>{phase.name} phase</strong></div><span className="screen-avatar">IS</span></div><div className="screen-progress"><span style={{ width: `${(active + 1) * 25}%` }} /></div><div className="screen-progress-label"><span>Project momentum</span><b>{(active + 1) * 25}%</b></div><div className="screen-task-label">THIS WEEK’S FOCUS</div><div className="screen-task">{phase.points[0]}<span><Check size={12} /></span></div><div className="screen-task">{phase.points[1]}<span><Check size={12} /></span></div><div className="screen-note"><span className="note-icon"><phase.icon size={15} /></span><span><b>A clear next step.</b><small>{phase.copy}</small></span></div></div></div></div></div>
+  </div></section>
+}
